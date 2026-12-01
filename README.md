@@ -10,7 +10,7 @@ A patient tells their story once, on their phone and in their own language, befo
 
 ---
 
-## The problem
+## The problem:
 
 Razia is 72, speaks Bengali, has no car and takes five medicines. At every visit she retells her story to the trainee, the nurse, the doctor and the pharmacist, and each retelling loses detail, especially about medicines. Her bottle at home says metformin **500 mg**. Her pharmacy filled **1000 mg** after her last visit raised the dose. Nobody lines those records up before she arrives.
 
@@ -24,7 +24,7 @@ Razia is 72, speaks Bengali, has no car and takes five medicines. At every visit
 6. **Scheduler** queries Zetaris for van stops and slots, and picks one within walking distance with a crew that speaks her language.
 7. The nurse verifies one summary that **every caregiver** (nurse, doctor, pharmacist) sees.
 
-## Architecture
+## Architecture:
 
 ```mermaid
 flowchart TD
@@ -163,7 +163,7 @@ tests/         node:test suites, mock services, vendored H-MEM conformance suite
 docs/          SPEC, ARCHITECTURE, SPONSOR_TECH, DEMO_SCRIPT, hmem-conformance.txt
 ```
 
-## Pre-existing components
+## Pre-existing components:
 
 None of EchoRx's own code existed before the build window. These open-source components are reused: the Meterless H-MEM reference implementation and conformance suite (Apache-2.0, see [NOTICE](NOTICE)), React and zod.
 
